@@ -10,7 +10,7 @@ DSH 客户端 UI bundle，将原生侧栏排列为独立折叠的 **Pinned / Pro
 
 仓库根目录就是可安装的 bundle，已包含 `client.js`，无需 npm install、编译或安装脚本。
 
-1. `git clone <你指定并发布后的 GitHub 仓库地址>`。
+1. `git clone https://github.com/Riang-00/dsh-sidebar-sections.git`（私有仓库需要你的 GitHub 账号具备访问权限）。
 2. 打开 DSH → **插件 → 添加插件 → 安装第三方插件**。
 3. 选择或输入刚 clone 的**仓库根目录**（包含 package.json 与 cordis.patch.yml 的目录），不是 src 或 upstream。
 4. 确认安装并启用“三段式原生侧栏”。按 DSH 提示刷新页面或重启。
@@ -43,4 +43,4 @@ DSH 客户端 UI bundle，将原生侧栏排列为独立折叠的 **Pinned / Pro
 
 已在 DSH 0.2.2-rc.5 独立 Web profile 完成原生安装、项目新建、Recents、置顶/取消置顶、归档/恢复、搜索与卸载恢复；详见 [验收记录](docs/VERIFICATION.md)。测试未配置模型凭据，不代表付费模型成功生成或所有运行状态已端到端验证。
 
-三段折叠在刷新后默认展开。Pinned/Recents 保持固定排序，不提供拖拽；Projects 保留原生排序。上游“单列表”选项不改变三段结构，“工作区树”仍控制 Projects 层级。未指定远程 GitHub 地址前不创建远程仓库、不推送。
+三段折叠在刷新后默认展开。Pinned/Recents 保持固定排序，不提供拖拽；Projects 保留原生排序。上游“单列表”选项不改变三段结构，“工作区树”仍控制 Projects 层级。GitHub 仓库：https://github.com/Riang-00/dsh-sidebar-sections 。私有仓库直接从 Git 地址安装时，运行 DSH 的 Git 环境也必须具备该仓库的访问权限；否则先通过已认证的 Git clone，再选择本地目录安装。
