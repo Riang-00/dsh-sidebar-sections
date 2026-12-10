@@ -4,13 +4,11 @@ DSH 客户端 UI bundle，将原生侧栏排列为独立折叠的 **Pinned / Pro
 
 ## 效果展示
 
-以下为 DSH 0.2.2-rc.5 隔离 Web profile 的真实截图，仅裁剪侧栏区域，未修改界面内容。
+DeepSeek Harness 桌面端实际使用效果：左侧会话列表分为 **Pinned、Projects、Recents** 三段，沿用原生侧栏样式。
 
-| 浅色主题：置顶会话同时保留在所属项目 | 深色主题：未置顶会话汇总至 Recents |
-| --- | --- |
-| ![浅色侧栏，展示 Pinned、Projects、Recents 三段及原生置顶标记](docs/sidebar-light-preview.png) | ![深色侧栏，展示 Projects 与 Recents 中的同一会话](docs/sidebar-dark-preview.png) |
+![DeepSeek Harness 桌面端三段式侧栏：Pinned 置顶会话、Projects 工作区分组，以及跨工作区的 Recents 最近会话](docs/sidebar-showcase.png)
 
-截图中的会话为验收测试数据；深色截图拍摄时尚未置顶，因此 Pinned 为空。三段标题均可独立折叠，行样式、状态图标和操作由原生组件渲染。
+三段标题均可独立折叠，行样式、状态图标和操作由原生组件渲染。上图由使用者提供，保留完整原始画面。
 
 ## 兼容版本
 
